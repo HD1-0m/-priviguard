@@ -1,0 +1,4 @@
+<resources>
+
+    <style name="Theme.Priviguard" parent="Theme.MaterialComponents.Light" />
+</resources>
